@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vite --host 0.0.0.0","build":"tsc && vite build","eval":"tsx src/supervisor/evalHarness.ts"},"dependencies":{"@types/react":"latest","@types/react-dom":"latest","@vitejs/plugin-react":"latest","lucide-react":"latest","react":"latest","react-dom":"latest","tsx":"latest","typescript":"latest","vite":"latest"},"devDependencies":{"@types/node":"^25.9.1"}}

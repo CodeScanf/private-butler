@@ -1,0 +1,397 @@
+:root {
+  color: #101828;
+  background: #f3f6fb;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1480px, 100%);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: clamp(32px, 5vw, 56px);
+  line-height: 1;
+}
+
+.subtitle {
+  max-width: 860px;
+  color: #475467;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.risk-pill,
+.panel,
+.scenario-button,
+.candidate,
+.plan-node,
+.skill-card,
+.trace-row,
+.intent-row,
+.execution-row,
+.confirmation-card,
+.eval-card {
+  border: 1px solid #d9e2f1;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+}
+
+.risk-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  white-space: nowrap;
+  font-weight: 800;
+}
+
+.risk-pill.low {
+  color: #067647;
+  background: #ecfdf3;
+}
+
+.risk-pill.medium,
+.risk-pill.high {
+  color: #b54708;
+  background: #fffaeb;
+}
+
+.risk-pill.blocked {
+  color: #b42318;
+  background: #fef3f2;
+}
+
+.scenario-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.scenario-button {
+  cursor: pointer;
+  padding: 10px 14px;
+  color: #344054;
+}
+
+.scenario-button.active {
+  color: #ffffff;
+  border-color: #2563eb;
+  background: #2563eb;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 330px minmax(420px, 1fr) 370px;
+  gap: 18px;
+  align-items: start;
+}
+
+.panel {
+  padding: 18px;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: #1d2939;
+  font-weight: 900;
+}
+
+.chat-bubble {
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  line-height: 1.45;
+}
+
+.chat-bubble.user {
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+.chat-bubble.agent {
+  color: #344054;
+  background: #f8fafc;
+  border: 1px solid #e4e7ec;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.stat-grid div {
+  padding: 12px;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.stat-grid span,
+.node-heading span,
+.trace-row span,
+.intent-row span,
+.execution-row span {
+  display: block;
+  color: #667085;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.candidate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 12px;
+}
+
+.candidate.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.candidate p,
+.plan-summary p,
+.plan-node p,
+.skill-card p,
+.skill-summary p,
+.trace-row p,
+.intent-row em,
+.execution-row p,
+.evidence-list p,
+.eval-card p {
+  margin: 4px 0 0;
+  color: #667085;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.plan-summary {
+  margin-bottom: 14px;
+  padding: 16px;
+  border-radius: 18px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0f172a, #1d4ed8);
+}
+
+.node-list,
+.trace-list,
+.evidence-list,
+.skill-list {
+  display: grid;
+  gap: 10px;
+}
+
+.plan-node {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  gap: 12px;
+  padding: 14px;
+}
+
+.skill-summary {
+  margin-bottom: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.skill-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: start;
+  padding: 14px;
+}
+
+.skill-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.skill-missing {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  color: #92400e;
+  background: #fffbeb;
+  font-size: 13px;
+}
+
+.plan-node.replaced,
+.plan-node.new {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.plan-node.blocked {
+  border-color: #f04438;
+  background: #fef3f2;
+}
+
+.node-index {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  color: #ffffff;
+  border-radius: 50%;
+  background: #2563eb;
+  font-weight: 900;
+}
+
+.node-heading {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.status-chip {
+  align-self: start;
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: #344054;
+  background: #eef2f6;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.warning {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #b42318 !important;
+}
+
+.trace-row,
+.intent-row,
+.execution-row,
+.eval-card,
+.confirmation-card {
+  padding: 12px;
+}
+
+.trace-row {
+  display: grid;
+  grid-template-columns: 120px 160px 1fr;
+  gap: 10px;
+}
+
+.confirmation-card {
+  margin-bottom: 16px;
+  color: #1d2939;
+  background: #f8fafc;
+}
+
+.tier-line {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  color: #1d4ed8;
+  background: #eff6ff;
+  font-weight: 800;
+}
+
+.intent-row,
+.execution-row {
+  margin-bottom: 10px;
+}
+
+.intent-row strong,
+.intent-row em,
+.execution-row code {
+  display: block;
+}
+
+.execution-row.success {
+  border-color: #12b76a;
+  background: #ecfdf3;
+}
+
+.execution-row.blocked {
+  border-color: #f79009;
+  background: #fffaeb;
+}
+
+.evidence-list > div {
+  padding: 10px 0;
+  border-bottom: 1px solid #e4e7ec;
+}
+
+.eval-card {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  background: #f0f9ff;
+}
+
+@media (max-width: 1180px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trace-row,
+  .skill-card {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+}
